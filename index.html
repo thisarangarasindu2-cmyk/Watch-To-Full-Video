@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watch Full Video</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        body {
+            background-color: #0b0f19;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+            padding: 20px;
+        }
+        .container {
+            background: #151c2e;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+            max-width: 450px;
+            width: 100%;
+            border: 1px solid #1f2a44;
+        }
+        h1 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #00d2fe;
+        }
+        p {
+            font-size: 15px;
+            color: #a0aec0;
+            margin-bottom: 30px;
+        }
+        .watch-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: linear-gradient(135deg, #ff0055, #9d4edd);
+            color: white;
+            text-decoration: none;
+            padding: 15px 35px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 50px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(255, 0, 85, 0.4);
+        }
+        .watch-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255, 0, 85, 0.6);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Watch To Full Video</h1>
+        <p>Click the button below to unlock and watch the high-quality full video instantly.</p>
+        
+        <a href="#" id="watchBtn" class="watch-btn">▶ Click to Watch</a>
+    </div>
+
+    <script>
+        // 🛑 මෙන්න මේ ලින්ක් දෙක වෙනුවට ඔයාගේ Monetag Direct Links දෙක දාන්න මචං!
+        const FIRST_DIRECT_LINK = "https://omg10.com/4/10533277"; 
+        const SECOND_DIRECT_LINK = "https://omg10.com/4/10624506";
+
+        // 1. යූසර් බටන් එක ක්ලික් කරපු ගමන් වෙන දේ:
+        document.getElementById('watchBtn').addEventListener('click', function(e) {
+            e.preventDefault(); // Default ලින්ක් එක නවත්වනවා
+            
+            // බ්‍රවුසර් හිස්ට්‍රි එක වෙනස් කරනවා (යූසර් Back යන්න හදද්දී දෙවෙනි ලින්ක් එකට යවන්න)
+            window.history.pushState(null, null, window.location.href);
+            
+            // නව ටැබ් එකක පළවෙනි මොනෙටැග් ලින්ක් එක ඕපන් කරනවා
+            window.open(FIRST_DIRECT_LINK, '_blank');
+            
+            // ඒ ගමන්ම දැනට ඉන්න පේජ් එක ඇතුළෙන්ම පළවෙනි ලින්ක් එකටත් යවනවා (Double Traffic!)
+            window.location.href = FIRST_DIRECT_LINK;
+        });
+
+        // 2. ⚡ යූසර් බ්‍රවුසර් එකේ BACK බටන් එක ඔබපු ගමන් වෙන මැජික් එක:
+        window.addEventListener('popstate', function () {
+            // යූසර්ට ආපහු හැරෙන්න නොදී කෙලින්ම දෙවෙනි මොනෙටැග් ලින්ක් එකට ඇදලා ඇරලනවා!
+            window.location.href = SECOND_DIRECT_LINK;
+        });
+    </script>
+
+</body>
+</html>
